@@ -1,0 +1,225 @@
+CSC 62201
+:
+Fundamentals of Machine Learning
+Week 5 Practical Assignment: Regression Analysis Pipeline
+Group 1: Housing Price Prediction
+Dataset: Boston Housing Dataset
+Source: https://www.kaggle.com/datasets/altavish/boston-housing-dataset
+Target Variable: House Price
+Part A: Data Loading & Preprocessing (15 Marks)
+Load the dataset and display the first 5 rows.
+How many rows and columns does the dataset contain?
+Identify numerical and categorical features.
+Are there missing values? Show a summary.
+What strategy will you use to handle missing values? Justify your choice.
+Apply normalization or standardization. Why did you choose this method?
+Convert any incorrect data types (e.g., date, categorical).
+Part B: Exploratory Data Analysis (EDA) (20 Marks)
+Compute mean, median, variance, and standard deviation of the target variable.
+Plot histogram of the target variable and describe its distribution.
+Plot scatter plots between key features and the target variable.
+Compute and visualize correlation matrix.
+Which features are strongly correlated with the target?
+Identify any outliers. How do they affect the dataset?
+Part C: Feature Engineering (15 Marks)
+Create at least two new features from existing variables.
+Create one interaction feature (e.g., Feature A × Feature B).
+Apply any transformation (log, square, etc.) if necessary.
+Explain how the engineered features improve prediction.
+Part D: Regression Modeling (25 Marks)
+Split the dataset into training and testing sets (80/20).
+Train a Linear Regression model.
+Train a Decision Tree Regressor.
+Compare predictions from both models.
+Which model performs better based on initial observation?
+Part E: Model Evaluation & Error Analysis (15 Marks)
+Compute RMSE, MAE, and R² for both models.
+Compare model performance using these metrics.
+Plot residuals for each model.
+Analyze whether errors are randomly distributed.
+Perform cross-validation and compute mean and standard deviation of metrics.
+Which model is more stable based on standard deviation?
+Part F: Presentation & Reflection (10 Marks)
+Summarize key findings from preprocessing and EDA.
+Which features contributed most to prediction?
+Discuss limitations of your dataset.
+Suggest at least two improvements to the model.
+Present results in a table (mean ± standard deviation).
+Prepare slides summarizing your workflow and results.
+Group 2: Energy Consumption Prediction
+Dataset: Appliances Energy Dataset
+Source: https://archive.ics.uci.edu/ml/datasets/Appliances+energy+prediction
+Target Variable: Energy Usage
+Part A: Data Loading & Preprocessing (15 Marks)
+Load the dataset and display the first 5 rows.
+How many rows and columns does the dataset contain?
+Identify numerical and categorical features.
+Are there missing values? Show a summary.
+What strategy will you use to handle missing values? Justify your choice.
+Apply normalization or standardization. Why did you choose this method?
+Convert any incorrect data types (e.g., date, categorical).
+Part B: Exploratory Data Analysis (EDA) (20 Marks)
+Compute mean, median, variance, and standard deviation of the target variable.
+Plot histogram of the target variable and describe its distribution.
+Plot scatter plots between key features and the target variable.
+Compute and visualize correlation matrix.
+Which features are strongly correlated with the target?
+Identify any outliers. How do they affect the dataset?
+Part C: Feature Engineering (15 Marks)
+Create at least two new features from existing variables.
+Create one interaction feature (e.g., Feature A × Feature B).
+Apply any transformation (log, square, etc.) if necessary.
+Explain how the engineered features improve prediction.
+Part D: Regression Modeling (25 Marks)
+Split the dataset into training and testing sets (80/20).
+Train a Linear Regression model.
+Train a Decision Tree Regressor.
+Compare predictions from both models.
+Which model performs better based on initial observation?
+Part E: Model Evaluation & Error Analysis (15 Marks)
+Compute RMSE, MAE, and R² for both models.
+Compare model performance using these metrics.
+Plot residuals for each model.
+Analyze whether errors are randomly distributed.
+Perform cross-validation and compute mean and standard deviation of metrics.
+Which model is more stable based on standard deviation?
+Part F: Presentation & Reflection (10 Marks)
+Summarize key findings from preprocessing and EDA.
+Which features contributed most to prediction?
+Discuss limitations of your dataset.
+Suggest at least two improvements to the model.
+Present results in a table (mean ± standard deviation).
+Prepare slides summarizing your workflow and results.
+Group 3: Air Quality Regression
+Dataset: Air Quality Dataset
+Source: https://archive.ics.uci.edu/ml/datasets/Air+Quality
+Target Variable: CO Concentration
+Part A: Data Loading & Preprocessing (15 Marks)
+Load the dataset and display the first 5 rows.
+How many rows and columns does the dataset contain?
+Identify numerical and categorical features.
+Are there missing values? Show a summary.
+What strategy will you use to handle missing values? Justify your choice.
+Apply normalization or standardization. Why did you choose this method?
+Convert any incorrect data types (e.g., date, categorical).
+Part B: Exploratory Data Analysis (EDA) (20 Marks)
+Compute mean, median, variance, and standard deviation of the target variable.
+Plot histogram of the target variable and describe its distribution.
+Plot scatter plots between key features and the target variable.
+Compute and visualize correlation matrix.
+Which features are strongly correlated with the target?
+Identify any outliers. How do they affect the dataset?
+Part C: Feature Engineering (15 Marks)
+Create at least two new features from existing variables.
+Create one interaction feature (e.g., Feature A × Feature B).
+Apply any transformation (log, square, etc.) if necessary.
+Explain how the engineered features improve prediction.
+Part D: Regression Modeling (25 Marks)
+Split the dataset into training and testing sets (80/20).
+Train a Linear Regression model.
+Train a Decision Tree Regressor.
+Compare predictions from both models.
+Which model performs better based on initial observation?
+Part E: Model Evaluation & Error Analysis (15 Marks)
+Compute RMSE, MAE, and R² for both models.
+Compare model performance using these metrics.
+Plot residuals for each model.
+Analyze whether errors are randomly distributed.
+Perform cross-validation and compute mean and standard deviation of metrics.
+Which model is more stable based on standard deviation?
+Part F: Presentation & Reflection (10 Marks)
+Summarize key findings from preprocessing and EDA.
+Which features contributed most to prediction?
+Discuss limitations of your dataset.
+Suggest at least two improvements to the model.
+Present results in a table (mean ± standard deviation).
+Prepare slides summarizing your workflow and results.
+Group 4: Wine Quality Prediction
+Dataset: Wine Quality Dataset
+Source: https://archive.ics.uci.edu/ml/datasets/Wine+Quality
+Target Variable: Wine Quality Score
+Part A: Data Loading & Preprocessing (15 Marks)
+Load the dataset and display the first 5 rows.
+How many rows and columns does the dataset contain?
+Identify numerical and categorical features.
+Are there missing values? Show a summary.
+What strategy will you use to handle missing values? Justify your choice.
+Apply normalization or standardization. Why did you choose this method?
+Convert any incorrect data types (e.g., date, categorical).
+Part B: Exploratory Data Analysis (EDA) (20 Marks)
+Compute mean, median, variance, and standard deviation of the target variable.
+Plot histogram of the target variable and describe its distribution.
+Plot scatter plots between key features and the target variable.
+Compute and visualize correlation matrix.
+Which features are strongly correlated with the target?
+Identify any outliers. How do they affect the dataset?
+Part C: Feature Engineering (15 Marks)
+Create at least two new features from existing variables.
+Create one interaction feature (e.g., Feature A × Feature B).
+Apply any transformation (log, square, etc.) if necessary.
+Explain how the engineered features improve prediction.
+Part D: Regression Modeling (25 Marks)
+Split the dataset into training and testing sets (80/20).
+Train a Linear Regression model.
+Train a Decision Tree Regressor.
+Compare predictions from both models.
+Which model performs better based on initial observation?
+Part E: Model Evaluation & Error Analysis (15 Marks)
+Compute RMSE, MAE, and R² for both models.
+Compare model performance using these metrics.
+Plot residuals for each model.
+Analyze whether errors are randomly distributed.
+Perform cross-validation and compute mean and standard deviation of metrics.
+Which model is more stable based on standard deviation?
+Part F: Presentation & Reflection (10 Marks)
+Summarize key findings from preprocessing and EDA.
+Which features contributed most to prediction?
+Discuss limitations of your dataset.
+Suggest at least two improvements to the model.
+Present results in a table (mean ± standard deviation).
+Prepare slides summarizing your workflow and results.
+Group 5: Student Score Prediction
+Dataset: Student Performance Dataset
+Source: https://archive.ics.uci.edu/ml/datasets/student+performance
+Target Variable: Final Grade
+Part A: Data Loading & Preprocessing (15 Marks)
+Load the dataset and display the first 5 rows.
+How many rows and columns does the dataset contain?
+Identify numerical and categorical features.
+Are there missing values? Show a summary.
+What strategy will you use to handle missing values? Justify your choice.
+Apply normalization or standardization. Why did you choose this method?
+Convert any incorrect data types (e.g., date, categorical).
+Part B: Exploratory Data Analysis (EDA) (20 Marks)
+Compute mean, median, variance, and standard deviation of the target variable.
+Plot histogram of the target variable and describe its distribution.
+Plot scatter plots between key features and the target variable.
+Compute and visualize correlation matrix.
+Which features are strongly correlated with the target?
+Identify any outliers. How do they affect the dataset?
+Part C: Feature Engineering (15 Marks)
+Create at least two new features from existing variables.
+Create one interaction feature (e.g., Feature A × Feature B).
+Apply any transformation (log, square, etc.) if necessary.
+Explain how the engineered features improve prediction.
+Part D: Regression Modeling (25 Marks)
+Split the dataset into training and testing sets (80/20).
+Train a Linear Regression model.
+Train a Decision Tree Regressor.
+Compare predictions from both models.
+Which model performs better based on initial observation?
+Part E: Model Evaluation & Error Analysis (15 Marks)
+Compute RMSE, MAE, and R² for both models.
+Compare model performance using these metrics.
+Plot residuals for each model.
+Analyze whether errors are randomly distributed.
+Perform cross-validation and compute mean and standard deviation of metrics.
+Which model is more stable based on standard deviation?
+Part F: Presentation & Reflection (10 Marks)
+Summarize key findings from preprocessing and EDA.
+Which features contributed most to prediction?
+Discuss limitations of your dataset.
+Suggest at least tw
+o improvements to the model.
+Present results in a table (mean ± standard deviation).
+Prepare slides summarizing your workflow and results.

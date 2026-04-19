@@ -1,0 +1,943 @@
+
+
+===== PAGE 1 =====
+1
+CSC 62201: Fundamentals of Machine 
+Learning
+— Supervised Learning Basics —
+By Harriet Sibitenda
+BCS
+3/29/2026 1
+
+
+===== PAGE 2 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 53
+LEARNING
+
+
+===== PAGE 3 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 84
+LEARNING
+
+
+===== PAGE 4 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 85
+LEARNING
+
+
+===== PAGE 5 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 86
+LEARNING
+
+
+===== PAGE 6 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 87
+LEARNING
+
+
+===== PAGE 7 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023 88
+LEARNING
+
+
+===== PAGE 8 =====
+Types:
+Simple Linear Regression:
+Involves a single independent variable.
+y = wx + b
+Multiple Linear Regression:
+Involves multiple independent variables.
+
+
+===== PAGE 9 =====
+Intuition Behind Linear Regression
+➢ The goal is to find the best-fitting line (or hyperplane in higher dimensions) that 
+minimizes the error between the predicted values Y- and the actual values Y
+➢ The "best fit" is achieved by optimizing the weights w and bias b to minimize the cost 
+function.
+y = wx + b
+Example:
+Suppose you have data of house sizes X and their prices Y:
+A linear regression model predicts house prices based on size by finding a straight line that 
+best matches the data.
+
+
+===== PAGE 10 =====
+Loss Functions
+• The loss function is a method of evaluating how well your machine learning algorithm
+models your featured data set.
+• In other words, loss functions are a measurement of how good your model is in terms of
+predicting the expected outcome.
+• The cost function and loss function refer to the same context (i.e. the training process
+that uses backpropagation to minimize the error between the actual and predicted
+outcome).
+• We calculate the cost function as the average of all loss function values whereas we
+calculate the loss function for each sample output compared to its actual value.
+• The loss function is directly related to the predictions of the model you’ve built.
+• If your loss function value is low, your model will provide good results.
+• The loss function (or rather, the cost function) you use to evaluate the model
+performance needs to be minimized to improve its performance.
+
+
+===== PAGE 11 =====
+Types of Regression Losses
+• Mean Square Error / Quadratic Loss / L2 Loss
+• Mean Absolute Error / L1 Loss
+• Huber Loss / Smooth Mean Absolute Error
+• Log-Cosh Loss
+• Quantile Loss
+
+
+===== PAGE 12 =====
+Cost Function
+Purpose:
+➢ The cost function measures the error or differencebetween the predicted values Y-
+and the actual values Y.
+➢ In linear regression, we use the Mean Squared Error (MSE) as the cost function.
+
+
+===== PAGE 13 =====
+Why Use MSE?
+➢ Squaring the errors ensures they are positive, avoidingcancellations between positive and negative errors.
+➢ Larger errors are penalized more heavily,encouragingthe model to minimize big mistakes.
+Minimizing the Cost Function:
+➢ The goal of training the model is to find w and b such that the cost function J(w,b) is minimized.
+➢ Optimizationtechniques like Gradient Descent are used for this purpose.
+
+
+===== PAGE 14 =====
+Example Workflow of Linear Regression
+• Collect training data (X, y).
+• Initialize w and b randomly.
+• Compute the cost function J(w,b)using MSE
+• Update w and b iterativelyto reduce the cost function (using Gradient Descent).
+• Evaluatethe model using new data.
+
+
+===== PAGE 15 =====
+Gradient Descent for Linear Regression
+Y i = β 0 + β 1 X i
+where Y i = Dependent variable, 
+β 0 = constant/Intercept,
+β 1 = Slope/Intercept,
+X i = Independent variable.
+The goal of the linear regression algorithm is to get the best values for B 0 and B 1 to find the best-fit line.
+The best-fit line is a line that has the least error which means the error between predicted values and 
+actual values should be minimum.
+
+
+===== PAGE 16 =====
+But how the linear regression finds out which is the best fit line?
+➢ The goal of the linear regression algorithm is to get the best values for B0 and B1 to find the best fit line.
+➢ The best fit line is a line that has the least error which means the error between predicted values and 
+actual values should be minimum.
+
+
+===== PAGE 17 =====
+We calculate MSE using the simple linear equation : Y i = β 0 + β 1 X i
+➢ Using the MSE function, we’ll update the values of B 0 and B 1 such that the MSE value settles at 
+the minima.
+➢ These parameters can be determined using the gradient descent method such that the value for 
+the cost function is minimum.
+
+
+===== PAGE 18 =====
+➢ Gradient Descent is one of the optimization algorithms that optimize the cost function (objective function)
+to reach the optimal minimal solution.
+➢ To find the optimum solution, we need to reduce the cost function (MSE) for all data points. This is done
+by updating the values of the slope coefficient (B1) and the constant coefficient (B0) iteratively until we
+get an optimal solution for the linear function.
+
+
+===== PAGE 19 =====
+A regression model optimizes the gradient descent algorithm to update the coefficients of the line by
+reducing the cost function by randomly selecting coefficient values and then iteratively updating the
+coefficientvalues to reach the minimum cost function.
+In the gradient descent algorithm, the number of steps you’re taking can be considered as the learning 
+rate, and this decides how fast the algorithm convergesto the minima.
+
+
+===== PAGE 20 =====
+
+
+
+===== PAGE 21 =====
+
+
+
+===== PAGE 22 =====
+
+
+
+===== PAGE 23 =====
+
+
+
+===== PAGE 24 =====
+
+
+
+===== PAGE 25 =====
+
+
+
+===== PAGE 26 =====
+
+
+
+===== PAGE 27 =====
+
+
+
+===== PAGE 28 =====
+Multiple Linear Regression (MLR)
+Introduction
+➢ Multiple Linear Regression (MLR) is a statistical technique used to model the relationship between one 
+dependent variable (target)and two or more independent variables (predictors).
+➢ The goal is to find the linear equation that best predicts the dependent variable using the independent 
+variables.
+
+
+===== PAGE 29 =====
+Assumptions of MLR
+Linearity: The relationship between dependent and independent variables is linear .
+Independence: Observations are independent of each other .
+Homoscedasticity:The variance of residuals is constant across all levels of the independent variables.
+No Multicollinearity: Independent variables are not highly correlatedwith each other .
+Normality: Residuals (errors) are normally distributed.
+Applications
+➢ Predicting housing prices based on featureslike size, location, and number of rooms.
+➢ Forecastingsales using advertising spend on differentplatforms.
+➢ Estimating the impact of multiple factorson employee performance
+
+
+===== PAGE 30 =====
+Differentevaluation metrics are used to measure how well a model predicts
+continuous values.
+
+
+===== PAGE 31 =====
+
+
+
+===== PAGE 32 =====
+
+
+
+===== PAGE 33 =====
+
+
+
+===== PAGE 34 =====
+
+
+
+===== PAGE 35 =====
+
+
+
+===== PAGE 36 =====
+
+
+
+===== PAGE 37 =====
+
+
+
+===== PAGE 38 =====
+
+
+
+===== PAGE 39 =====
+
+
+
+===== PAGE 40 =====
+
+
+
+===== PAGE 41 =====
+
+
+
+===== PAGE 42 =====
+
+
+
+===== PAGE 43 =====
+
+
+
+===== PAGE 44 =====
+Types of Gradient Descent
+Batch, Stochastic, and Mini-Batch Gradient Descent
+
+
+===== PAGE 45 =====
+Gradient Descent is an optimization algorithm used to minimize the cost
+function by iteratively moving in the direction of the steepest descent
+(negative gradient).
+
+
+===== PAGE 46 =====
+Types of Gradient Descent
+1. Batch Gradient Descent
+2. Stochastic Gradient Descent (SGD)
+3. Mini-Batch Gradient Descent
+
+
+===== PAGE 47 =====
+Batch Gradient Descent
+Uses the entire dataset to compute the gradient.
+• Advantages: Stable updates, convergesto global minimum.
+• Disadvantages:Slow for large datasets, high memory usage.
+• Best for small datasets.
+
+
+===== PAGE 48 =====
+Stochastic Gradient Descent (SGD)
+Uses one random sample to compute the gradient per iteration.
+• Advantages:Faster updates, suitable for large datasets.
+• Disadvantages:Noisy updates, may oscillate around minimum.
+• Best for online learning and large-scale data.
+
+
+===== PAGE 49 =====
+Mini-Batch Gradient Descent
+Splits the dataset into small batches for gradient computation.
+• Advantages:Faster convergence,balanced approach.
+• Disadvantages:Requires batch size tuning, slight oscillations.
+• Most commonly used in deep learning.
+
+
+===== PAGE 50 =====
+Comparison of Gradient Descent Types
+• Batch GD:
+• Update: Once per epoch
+• Stable but slow.
+• SGD:
+• Update: Once per sample
+• Fast but noisy.
+• Mini-Batch GD:
+• Update: Once per batch
+• Balanced and efficient.
+
+
+===== PAGE 51 =====
+Applications
+• Batch GD: Small datasets (e.g., linear regression)
+• SGD: Online learning (e.g., recommender systems).
+• Mini-Batch GD: Deep learning models.
+
+
+===== PAGE 52 =====
+Normalization and Standardization
+Normalization:
+Rescales the values of a dataset to a range of [0, 1] or [-1, 1].
+Standardization:
+Transformsdata to have a mean ( ) of 0 and a standard deviation ( ) of 1.
+
+
+===== PAGE 53 =====
+Why Are These Important?
+Normalization:
+➢ Useful for algorithms like k-Nearest Neighbors (k-NN) and Neural Networks that are sensitive to the scale 
+of data.
+➢ Ensures all featurescontribute equally to the model.
+Standardization:
+➢ Essential for models assuming Gaussian distribution or sensitive to featuremagnitude, such as Support 
+VectorMachines (SVM), Principal Component Analysis (PCA), and Linear Regression.
+➢ Improves convergencespeed during optimizationin Gradient Descent.
+
+
+===== PAGE 54 =====
+Normalization Example:
+Feature 1 (Height in cm): [150, 160, 170, 180, 190]
+Feature 2 (Weight in kg): [50, 60, 70, 80, 90]
+Normalized Data:
+Height: [0, 0.25, 0.5, 0.75, 1]
+Weight: [0, 0.25, 0.5, 0.75, 1]
+StandardizationExample:
+Feature (Scores): [50, 60, 70, 80, 90]
+Mean = 70
+Standard Deviation = 15.81
+StandardizedData:
+[−1.26,−0.63,0,0.63,1.26]
+[−1.26,−0.63,0,0.63,1.26]
+Useful for SVM or PCA as it makes the feature mean-centered.
+
+
+===== PAGE 55 =====
+import numpy as np
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LinearRegression 
+from sklearn.model_selectionimport train_test_split
+X = np.array([1, 2, 3, 4, 5,7,8,9,10,15,17,19,21]).reshape(-1, 1)
+y = np.array([2,4, 5, 4, 5,7,9,10,12,15,18,20,25])
+X_train, X_test, y_train, y_test = train_test_split(X,y,test_size=0.2,random_state=32) 
+model = LinearRegression()
+model.fit(X_train,y_train) 
+y_pred = model.predict(X_test)
+plt.scatter(X,y,color="blue", label="Data Points")
+plt.plot(X, model.predict(X), color="red", label="Best Fit Line") 
+plt.xlabel("X")
+plt.ylabel("y")
+plt.title("LinearRegression: Best Fit Line") 
+plt.legend()
+plt.show()
+new_data = np.array([[30]]) # Replace with your input 
+predicted_output= model.predict(new_data)
+print(f"Predictedoutput for {new_data.flatten()}: {predicted_output[0]:.2f}")
+
+
+===== PAGE 56 =====
+Introduction to Overfitting and Underfitting
+➢ Overfitting and underfitting are common problems in machine learning that affect 
+model performance.
+➢ They arise from the trade-off between a model's complexity and its ability to generalize 
+to new,unseen data.
+
+
+===== PAGE 57 =====
+Underfitting:
+A model is underfitting when it is too simple to capture the underlying patterns in the data.
+Symptoms:
+➢ High training error.
+➢ High testing error.
+Causes:
+➢ Model lacks complexity.
+➢ Insufficient training.
+➢ Features are not informativeenough.
+Example: Using a linear regression model to fit non-linear data
+
+
+===== PAGE 58 =====
+Overfitting:
+A model is overfitting when it learns not only the patterns but also the noise in the training 
+data.
+Symptoms:
+➢ Low training error.
+➢ High testing error.
+Causes:
+➢ Model is too complex.
+➢ Insufficient training data for the model's complexity.
+➢ No regularizationapplied.
+Example: A decision tree with very deep splits that memorizes the training data.
+
+
+===== PAGE 59 =====
+Example predicting house prices:
+Underfitting: Using only the size of the house as a feature while ignoring other factors like 
+location, number of bedrooms, etc.
+Overfitting: Including irrelevant details like the color of the walls, which does not 
+generalizeto new data.
+
+
+===== PAGE 60 =====
+What is Regularization?
+➢ Regularizationis a technique to prevent overfitting in machine learning models.
+➢ It adds a penalty term to the loss function to shrink the magnitude of coefficients,ensuring the model 
+generalizeswell to new data.
+Lasso Regularization
+➢ Least Absolute Shrinkage and Selection Operator .
+➢ Penalty T erm:Adds the L1 norm (sum of absolute values of coefficients) to the loss function.
+
+
+===== PAGE 61 =====
+Key Features:
+➢ Shrinks coefficients.
+➢ Feature Selection: Some coefficientsare reduced to exactly zero,effectivelyremoving 
+irrelevantfeatures.
+When to Use:
+When you suspect some features are irrelevant and want to automaticallyselect the most 
+important ones.
+
+
+===== PAGE 62 =====
+Ridge Regularization
+Penalty T erm:Adds the L2 norm (sum of squares of coefficients)to the loss function.
+Key Features:
+➢ Shrinks coefficientsbut does not make them zero.
+➢ Retains all featuresand is better for handling multicollinearity(correlatedfeatures).
+When to Use:
+When all featuresare expected to contribute to the target variable, even if minimally.
+
+
+===== PAGE 63 =====
+Lasso Regularization:Feature Selection in Predictive Modeling
+Example:
+A healthcare company is building a predictive model to estimate a patient's risk of developing diabetes based 
+on featureslike age, BMI, cholesterollevels, glucose levels, and hundreds of genetic markers.
+Problem:
+➢ Many features(like certain genetic markers)might have little to no effecton the outcome.
+➢ Including all featuresincreases model complexity and could lead to overfitting.
+Solution:
+➢ Apply Lasso regularizationto automaticallyreduce irrelevant features'coefficientsto 0.
+➢ The model keeps only the most important features,making it simpler and more interpretablefor clinicians.
+
+
+===== PAGE 64 =====
+Ridge Regularization:Improving Predictions in Multicollinear Data
+Example:
+An e-commerce company wants to predict product demand based on factors like price, discount offered, 
+advertising spend, and competitor pricing.
+Problem:
+➢ Some features(e.g., "price" and "discount offered")are highly correlated,leading to multicollinearity.
+➢ Standard linear regression struggles in such scenarios, resulting in unstable coefficient estimates.
+Solution:
+➢ Use Ridge regularization, which penalizes large coefficientswithout dropping any features.
+➢ Ridge shrinks the correlatedfeaturecoefficients,stabilizing predictions while retaining all information.
+
+
+===== PAGE 65 =====
+Dataset: Predict house prices based on features like size, location, and age.
+Lasso: Automatically drops less relevant features like age if size and location explain most of 
+the variance.
+Ridge: Keeps all features and distributes importance across them, even if age has minimal 
+impact.
+Lasso = Simpler,interpretablemodels (use when feature selection is needed).
+Ridge = Stable, robust predictions (use when all features are useful).
+
+
+===== PAGE 66 =====
+
+
+
+===== PAGE 67 =====
+
+
+
+===== PAGE 68 =====
+
+
+
+===== PAGE 69 =====
+
+
+
+===== PAGE 70 =====
+
+
+
+===== PAGE 71 =====
+1000590
+
+
+===== PAGE 72 =====
+100090
+
+
+===== PAGE 73 =====
+
+
+
+===== PAGE 74 =====
+
+
+
+===== PAGE 75 =====
+1000590
+
+
+===== PAGE 76 =====
+95534
+
+
+===== PAGE 77 =====
+Bias, Variance,and Tradeoff
+Bias is when the model is too simple and cannot capture the pattern in the data properly. 
+This leads to underfitting.
+Example
+Imagine you are trying to guess someone's age??
+Instead of analyzing details like height, hair color,and clothing
+you always guess the same averageage for everyone (e.g., 25 years).
+This is a high bias guess because you ignore specific details and make overly simplistic 
+assumptions.
+
+
+===== PAGE 78 =====
+Variance is when the model is too complex and tries to learn even the smallest details 
+(noise) in the data. This leads to overfitting.
+Youtry to guess someone’sage again?? 
+But this time you overanalyzeeverything:
+1. She has long hair, so she must be 20.
+2. Oh wait, she’swearing glasses, so maybe she’s22.
+3. Wait, a slight wrinkle? Maybe 28.
+This is high variance because you are too sensitive to small details that don’t really 
+matter.
+
+
+===== PAGE 79 =====
+Bias-Variance Tradeoff(Simple Analogy of Exam)
+High Bias (Underfitting):
+➢ Youonly study one chapter for the exam and ignore everything else.
+➢ Result: Youdon’t perform well because you miss most questions.
+➢ Model is too simple, unable to capture the full syllabus.
+High Variance(Overfitting):
+➢ Youtry to memorize every single word from the textbook, notes, and examples—even unnecessary details.
+➢ Result: Youget confused in the exam because you overanalyzedand didn’t focus on what’s important.
+➢ Model is too complex and learns unnecessary details.
+
+
+===== PAGE 80 =====
+Balanced Study (Optimal Tradeoff):
+➢ Youstudy all chapters thoroughly but focus on understandingthe key concepts and main topics.
+➢ Result: Youperform well on the exam because you have the right balance of preparation.
+Bias = Toosimple → Underfitting → Misses the important details.
+Variance= Toocomplex → Overfitting → Gets distracted by unnecessary details.
+Goal: Find the right balance (Bias-VarianceTradeoff) so the model can generalize well to new data.
+
+
+===== PAGE 81 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023
+81LEARNING
+
+
+===== PAGE 82 =====
+DepartmentofEECE,GIT
+19EEC334A: MACHINE9 January 2023
+82LEARNING Applications of Linear Regression
+Some popular applications of linear regression are:
+• Analyzing trends and sales estimates
+• Salary forecasting
+• Real estate prediction
+• Arriving at ETAsin traffic.
+
+
+===== PAGE 83 =====
+9 January 2023
+83
+
+
+===== PAGE 84 =====
+9 January 2023
+84
+
+
+===== PAGE 85 =====
+9 January 2023
+85
+
+
+===== PAGE 86 =====
+9 January 2023
+86
+
+
+===== PAGE 87 =====
+9 January 2023
+87
+
+
+===== PAGE 88 =====
+Dividing data set into two subsets:
+➢ Trainingset—a subset to train a model.
+➢ T estset—a subset to test the trained model.
+88
+
+
+===== PAGE 89 =====
+9 January 2023
+89
+
+
+===== PAGE 90 =====
+9 January 2023
+90
+
+
+===== PAGE 91 =====
+9 January 2023
+91
+
+
+===== PAGE 92 =====
+9 January 2023
+92
+
+
+===== PAGE 93 =====
+9 January 2023 EECE, GIT 19EEC334A: MACHINE
+LEARNING 132
+➢ The sigmoid function is a mathematical function used to map the predicted values to probabilities.
+➢ It maps any real value into another value within a range of 0 and 1.
+➢ The value of the logistic regression must be between 0 and 1, which cannot go beyond this limit, so 
+it forms a curve like the "S" form. The S-form curve is called the Sigmoid function or the logistic 
+function.
+➢ In logistic regression, we use the concept of the threshold value, which defines the probability of 
+either 0 or 1. Such as values above the threshold value tends to 1, and a value below the threshold 
+values tends to 0.
+
+
+===== PAGE 94 =====
+9 January 2023 133
+
+
+===== PAGE 95 =====
+9 January 2023
+95
+
+
+===== PAGE 96 =====
+The math behind Logistic regression
+9 January 2023
+96
+
+
+===== PAGE 97 =====
+9 January 2023
+97
+
+
+===== PAGE 98 =====
+9 January 2023
+98
+
+
+===== PAGE 99 =====
+Types of Loss Functions
+Classification Loss Functions( for  discrete  numeric  variables)
+1. Hinge Loss
+2.  Cross-Entropy Loss   
+Regression Loss Functions (for continuous   numeric  variables)
+1.   L1 Loss Function 
+2.   L2 Loss Function
+3. Huber Loss Function
+
+
+===== PAGE 100 =====
+9 January 2023
+100
+
+
+===== PAGE 101 =====
+9 January 2023
+101
+
+
+===== PAGE 102 =====
+9 January 2023
+102
+
+
+===== PAGE 103 =====
+9 January 2023
+103
+
+
+===== PAGE 104 =====
+9 January 2023
+104
+Type of Logistic Regression:
+• On the basis of the categories, Logistic Regression can be classified into three types:
+• Binomial: In binomial Logistic regression, there can be only two possible
+• types of dependent variables, such as 0 or 1, Pass or Fail, etc.
+• Multinomial: In multinomial Logistic regression, there can be three or more possible unordered types of the
+dependent variable, such as "cat", "dogs", or "sheep“
+• Ordinal: In ordinal Logistic regression, there can be three or more possible ordered types of dependent
+variables, such as "low", "Medium", or "High".
+
+
+===== PAGE 105 =====
+9 January 2023
+105
+
+
+===== PAGE 106 =====
+9 January 2023
+106
+
+
+===== PAGE 107 =====
+9 January 2023
+107
+
+
+===== PAGE 108 =====
+Y^= Predicted
+Y= Actual
+9 January 2023
+108
+Y^= Predicted
+Y= Actual
+
+
+===== PAGE 109 =====
+9 January 2023
+109
+
+
+===== PAGE 110 =====
+Hypothesis in Machine L earning
+➢A hypothesis in machine learning is the model’s presumption regarding the
+connection between the input features and the result.
+➢It is an illustration of the mapping function that the algorithm is attempting to
+discover using the training set.
+➢To minimize the discrepancy between the expected and actual outputs, the
+learning process involves modifying the weights that parameterize the
+hypothesis.
+➢The objective is to optimize the model’s parameters to achieve the best
+predictive performance on new, unseen data, and a cost function is used to
+assess the hypothesis’ accuracy.
+
+
+===== PAGE 111 =====
+How does a Hypothesis work?
+• In most supervised machine learning algorithms, our main goal is to 
+find a possible hypothesis from the hypothesis space that could map 
+out the inputs to the proper outputs. 
+• The following figure shows the common method to find out the 
+possible hypothesis from the Hypothesis space:
+
+
+===== PAGE 112 =====
+
+
+
+===== PAGE 113 =====
+• Hypothesis Space (H)
+➢Hypothesis space is the set of all the possible legal hypothesis.
+➢This is the set from which the machine learning algorithm would
+determine the best possible (only one) which would best describe the
+target function or the outputs.
+
+
+===== PAGE 114 =====
+• A hypothesis is a function that best describes the target in supervised machine
+learning. The hypothesis that an algorithm would come up depends upon the
+data and also depends upon the restrictions and bias that we have imposed on
+the data.
+• The Hypothesis can be calculated as:
+y=mx + by
+where,
+• y = range
+• m = slope of the lines
+• x = domain
+• b = intercept
+
+
+===== PAGE 115 =====
+• Hypothesis in machine learning are formulated based on various 
+algorithms and techniques, each with its representation. For example:
+
+
+===== PAGE 116 =====
+FIND–S ALGORITHM
+➢The find-S algorithm is a basic concept learning algorithm in machine
+learning.
+➢The find-S algorithm finds the most specific hypothesis that fits all the
+positive examples.
+➢We have to note here that the algorithm considers only those positive
+training example.
+➢The find-S algorithm starts with the most specific hypothesis and
+generalizes this hypothesis each time it fails to classify an observed
+positive training data.
+➢Hence, the Find-S algorithm moves from the most specific hypothesis to
+the most general hypothesis.
+
+
+===== PAGE 117 =====
+1. ? indicates that any value is acceptable for the attribute.
+2. specify a single required value ( e.g., Cold ) for the attribute.
+3. Φ indicates that no value is acceptable.
+4. The most general hypothesis is represented by: {?, ?, ?, ?, ?, ?}
+5. The most specific hypothesis is represented by: {ϕ , ϕ, ϕ, ϕ, ϕ, ϕ}
+
+
+===== PAGE 118 =====
+Steps:
+1. Start with the most specific hypothesis.
+h = {ϕ, ϕ, ϕ, ϕ, ϕ, ϕ}
+2. Take the next example and if it is negative, then no changes occur 
+to the hypothesis.
+3. If the example is positive and we find that our initial hypothesis is 
+too specific then we update our current hypothesis to a general 
+condition.
+4. Keep repeating the above steps till all the training examples are 
+complete.
+5. After we have completed all the training examples we will have 
+the final hypothesis when can use to classify the new examples.
+
+
+===== PAGE 119 =====
+FIND-S Algorithm
+
+
+===== PAGE 120 =====
+Training data vs Testing data
+• There are two key types of data used for machine learning training 
+and testing data. 
+• They each have a specific function to perform when building and 
+evaluating machine learning models. 
+• Machine learning algorithms are used to learn from data in datasets.
+• They discover patterns and gain knowledge, make choice and 
+examine those decisions.
+
+
+===== PAGE 121 =====
+Training and Testing Phases
+• Training Phase: The stage where a model learns from data to
+recognize patterns.
+• Testing Phase: The stage where the model's accuracy is evaluated
+using new data.
+• We understand this with a generalized Model.
+• Lets take a small dataset to understand this concept.
+
+
+===== PAGE 122 =====
+
+
+
+===== PAGE 123 =====
+Training Phase
+• Feed features (X) and target (X’) into the model
+• Model learns patterns and relationships between X and X’
+• Output: A trained model capable of making predictions
+• Example: A teacher teaching students by providing examples and 
+explanations
+• To Minimize errors during training to build a reliable model
+
+
+===== PAGE 124 =====
+Testing Phase
+• Its purpose is to evaluate model accuracy with new/unseen data/
+• Provide only features (X) to the model.
+• Model generates predicted data.
+• Compare predicted outputs with actual outputs (Y)
+• The difference between predicted and actual values is called Error 
+Margin.
+• A lower error margin indicates a more accurate model.
+
+
+===== PAGE 125 =====
+Difference between Training data and Testing data
+Features Training Data Testing Data
+Purpose The machine-learning model is trained using 
+training data. The more training data a model 
+has, the more accurate predictions it can 
+make.
+Testing data is used to evaluate the model's 
+performance.
+Exposure By using the training data, the model can gain 
+knowledge and become more accurate in its 
+predictions.
+Until evaluation, the testing data is not 
+exposed to the model. This guarantees that the 
+model cannot learn the testing data by heart 
+and produce flawless forecasts.
+Distribution This training data distribution should be 
+similar to the distribution of actual data that 
+the model will use.
+The distribution of the testing data and the 
+data from the real world differs greatly.
+Use To stop overfitting, training data is utilized. By making predictions on the testing data and 
+comparing them to the actual labels, the 
+performance of the model is assessed.
+Size Typically larger Typically smaller
